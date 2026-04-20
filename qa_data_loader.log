@@ -1,0 +1,14 @@
+2024-12-03 19:24:31,966 [INFO] Loading JSON data from qa_data.json...
+2024-12-03 19:24:31,967 [INFO] Loaded 175 Q&A pairs from JSON.
+2024-12-03 19:24:31,967 [INFO] Generating embeddings...
+2024-12-03 19:24:32,055 [INFO] Initializing Pinecone...
+2024-12-03 19:24:32,056 [INFO] Discovering subpackages in _NamespacePath(['/home/leo/.local/lib/python3.10/site-packages/pinecone_plugins'])
+2024-12-03 19:24:32,056 [INFO] Looking for plugins in pinecone_plugins.inference
+2024-12-03 19:24:32,060 [INFO] Installing plugin inference into Pinecone
+2024-12-03 19:24:33,371 [INFO] Accessing the Pinecone index: ticochatbot-srhr
+2024-12-03 19:24:33,877 [INFO] Storing embeddings in Pinecone...
+2024-12-03 19:24:33,878 [INFO] Discovering subpackages in _NamespacePath(['/home/leo/.local/lib/python3.10/site-packages/pinecone_plugins'])
+2024-12-03 19:24:33,878 [INFO] Looking for plugins in pinecone_plugins.inference
+2024-12-03 19:24:33,878 [INFO] Installing plugin inference into Pinecone
+2024-12-03 19:24:35,020 [ERROR] Failed to store data in Pinecone: PineconeVectorStore.__init__() got an unexpected keyword argument 'metadata'
+2024-12-03 19:24:35,021 [CRITICAL] An unexpected error occurred: PineconeVectorStore.__init__() got an unexpected keyword argument 'metadata'
